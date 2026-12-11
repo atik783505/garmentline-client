@@ -25,3 +25,5 @@ If the backend is unreachable, `lib/api/*` returns rich seeded demo data (6 line
 
 ## Styling
 Tailwind CSS 4 + HeroUI (`@heroui/react`, `@heroui/styles` imported in `globals.css`) with CSS-variable theme in `src/app/globals.css`. Charts are CSS bars (no chart library). Toasts via react-hot-toast.
+
+Live demo: https://garmentline-client.vercel.app (API: https://garmentline-server.vercel.app/api/health, demo-memory seed)
