@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+:root{
+  --bg-primary:#f7faf9; --surface:#ffffff; --surface-muted:#e8f0ee;
+  --text-primary:#10201c; --text-muted:#5b6f6a; --border-color:#d7e3df;
+  --brand:#0f766e; --accent:#f59e0b; --accent-dark:#92400e; --accent-soft:#fef3c7;
+}
+[data-theme="dark"]{
+  --bg-primary:#0b1513; --surface:#12211d; --surface-muted:#1b2f2a;
+  --text-primary:#e6f2ef; --text-muted:#9db8b1; --border-color:#24413a;
+  --brand:#2dd4bf; --accent:#fbbf24; --accent-dark:#fde68a; --accent-soft:#3a2c07;
+}
+body{background:var(--bg-primary);color:var(--text-primary);font-family:Inter,"Hind Siliguri",system-ui,sans-serif}
+.card{background:var(--surface);border:1px solid var(--border-color);border-radius:1rem;padding:1.25rem;box-shadow:0 1px 3px rgb(0 0 0/.05)}
+.input{width:100%;border:1px solid var(--border-color);border-radius:.75rem;padding:.55rem .8rem;background:var(--surface);color:var(--text-primary);font-weight:400}
