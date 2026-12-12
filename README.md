@@ -24,6 +24,6 @@ npm run build
 If the backend is unreachable, `lib/api/*` returns rich seeded demo data (6 lines with efficiency, hourly target/actual, defect Pareto, at-risk orders) and the UI labels it **"Demo data"**. Writes in demo mode show a toast and are **not persisted**. Demo logins (password `demo1234`): `owner|manager|supervisor|qc|hr|merchandiser@demo.garmentline`.
 
 ## Styling
-Tailwind CSS 4 + HeroUI (`@heroui/react`, `@heroui/styles` imported in `globals.css`) with CSS-variable theme in `src/app/globals.css`. Charts are CSS bars (no chart library). Toasts via react-hot-toast.
+Tailwind CSS 4 + HeroUI (`@heroui/react`, `@heroui/styles` imported in `globals.css`) with CSS-variable design tokens in `src/app/globals.css` (approved GarmentLine design: teal `#0F766E`, dark-teal `#0F2A26` sidebar, amber At Risk, red Critical, Inter + Hind Siliguri). Dark sidebar dashboard shell with top bar, mobile bottom nav, KPI cards, CSS charts (no chart library), big-stepper supervisor/QC entry, split-screen sign-in with demo role chips, Bangla/English toggle. Toasts via react-hot-toast.
 
 Live demo: https://garmentline-client.vercel.app (API: https://garmentline-server.vercel.app/api/health, demo-memory seed)
